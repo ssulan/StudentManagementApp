@@ -13,8 +13,32 @@ namespace StudentManagement.App.Models
         {
             Tools _tool = new();
 
-            //Remaining codes here
+            _tool.FakeData();
 
+            Menu();
+
+            Selection:
+            string selection = _tool.GetSelection().ToUpper();
+
+            switch (selection)
+            {
+                case "L":
+                    _tool.ListStudent();
+                    break;
+                case "A":
+
+                case "R":
+
+                case "U":
+
+                case "M":
+
+                case "Q":
+
+                default:
+                    Console.WriteLine("\nInvalid choice is made.");
+                    goto Selection;
+            }
 
         }
 
@@ -29,6 +53,9 @@ namespace StudentManagement.App.Models
             Console.WriteLine("5- Menu (M)");
             Console.WriteLine("6- Quit (Q)");
         }
+
+        
+        
 
 
     }
